@@ -1,0 +1,4 @@
+HidSharp 2.1.0, copyright James F. Bellinger, Apache License 2.0.
+https://github.com/IntergatedCircuits/HidSharp
+Adhan 0.9.0: https://github.com/davidpet86/Adhan-csharp
+HID++ packet behavior implemented from public protocol descriptions; no Solaar source files are included.
